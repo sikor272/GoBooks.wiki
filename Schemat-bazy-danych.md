@@ -20,7 +20,6 @@
 - ISBN (`String`, `@ISBN`)
 - tytuł (`String`)
 - autor (`Autor`) `@ManyToOne`
-- liczba stron (`Integer`)
 - data wydania (`Instant`)
 - kategoria (`Enum`)
 - wydawnictwo (`Wydawnictwo`) `@ManyToOne`
@@ -46,4 +45,4 @@
 
 - nazwa (`String`)
 
-![GoBooks](https://user-images.githubusercontent.com/29817358/112817993-553b5780-9083-11eb-9af2-4404591212b4.png)
+![GoBooks](https://user-images.githubusercontent.com/29817358/113725828-fe252a80-96f3-11eb-9ebf-66ba94885770.png)
